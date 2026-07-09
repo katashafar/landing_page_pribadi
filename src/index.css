@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bca: #005099;
+  --color-bca-light: #3373b3;
+  --color-bca-dark: #00386b;
+}
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900;
+  }
+}
